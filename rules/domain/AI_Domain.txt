@@ -115,6 +115,7 @@
 +.gemini.gstatic.com
 +.geminiweb-pa.clients.google.com
 +.geminiweb-pa.clients6.google.com
++.gemma.ai
 +.generativeai.google
 +.githubcopilot.com
 +.githubnext.com
