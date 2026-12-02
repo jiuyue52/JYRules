@@ -5933,6 +5933,7 @@
 +.aliasvisualizationstudio.com
 +.aliaswavefront.com
 +.alibabacloud.com
++.alibabacloudsso.com
 +.alicesw.com
 +.alicloud.com
 +.aliengu.com
@@ -12532,9 +12533,7 @@
 +.dulian.cc
 +.dumb1.com
 +.dumpxxx.net
-+.dungeonkeeper.cn
 +.dungeonkeeper.com
-+.dungeonkeeper.com.cn
 +.dunlop
 +.duo33.today
 +.duolaapian126.xyz
@@ -22753,7 +22752,6 @@
 +.mzstatic.com
 +.mzxwz.com
 +.n0099.net
-+.n0vadesktop.com
 +.n26.com
 +.n2qq.com
 +.n3ro.net
@@ -34132,7 +34130,6 @@
 +.yongli2223.cc
 +.yopornshop.com
 +.yoshisnewisland.com
-+.yostar.net
 +.yostarplat.com
 +.you-get.org
 +.you.com
