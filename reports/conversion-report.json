@@ -281,8 +281,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3880,
-          "accepted_rules_before_deduplication": 3880,
+          "candidate_rules": 3881,
+          "accepted_rules_before_deduplication": 3881,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -295,8 +295,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1286,
-          "accepted_rules_before_deduplication": 1286,
+          "candidate_rules": 1284,
+          "accepted_rules_before_deduplication": 1284,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -395,8 +395,8 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 55692,
-          "exact_duplicates_removed": 19663,
+          "input_rules": 55691,
+          "exact_duplicates_removed": 19662,
           "parent_covered_removed": 17454,
           "semantic_merges": 991,
           "output_rules": 17584
@@ -460,8 +460,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3880,
-          "accepted_rules_before_deduplication": 3880,
+          "candidate_rules": 3881,
+          "accepted_rules_before_deduplication": 3881,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -474,8 +474,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1286,
-          "accepted_rules_before_deduplication": 1286,
+          "candidate_rules": 1284,
+          "accepted_rules_before_deduplication": 1284,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -588,10 +588,10 @@
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 65065,
-          "exact_duplicates_removed": 23800,
-          "parent_covered_removed": 28642,
-          "semantic_merges": 536,
+          "input_rules": 65064,
+          "exact_duplicates_removed": 23799,
+          "parent_covered_removed": 28641,
+          "semantic_merges": 537,
           "output_rules": 12087
         },
         "exclude_deduplication": {
@@ -1173,8 +1173,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/geolocation-!cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 35075,
-          "accepted_rules_before_deduplication": 35075,
+          "candidate_rules": 35078,
+          "accepted_rules_before_deduplication": 35078,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1195,18 +1195,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 34997,
+        "source_rules_after_semantic_deduplication": 35000,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 34997,
+        "main_rules": 35000,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 62219,
+          "input_rules": 62222,
           "exact_duplicates_removed": 19627,
           "parent_covered_removed": 7595,
           "semantic_merges": 0,
-          "output_rules": 34997
+          "output_rules": 35000
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1225,15 +1225,15 @@
           "path": "rules/domain/Proxy_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 34997,
-          "sha256": "42ba017cbf4ccd990f43e1b27d204af822321154eefd928e92d3d23328c30a1b"
+          "rules": 35000,
+          "sha256": "0c5c7505492b76bde8ecd328c8e197fa447409c1d5693770fc91be57fdf21200"
         },
         {
           "path": "rules/domain/Proxy_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 34997,
-          "sha256": "d0ff7508703f8bc10812d07fe18ac362694d5fea8e217a8037b6c8c6a5409225"
+          "rules": 35000,
+          "sha256": "e7f56c2a0e4a2492b957f810a1792e5102d900079dadff51628ed52282a26494"
         }
       ]
     },
