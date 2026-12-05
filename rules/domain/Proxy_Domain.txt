@@ -24036,6 +24036,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -26929,6 +26930,7 @@
 +.seaporn.org
 +.search-start.org
 +.search.com
++.searchgpt.com
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
