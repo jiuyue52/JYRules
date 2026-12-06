@@ -1,7 +1,9 @@
 +.agentclientprotocol.com
 +.ai.com
 +.ai.google.dev
++.ai.meta.com
 +.ai.studio
++.aidemos.meta.com
 +.aiproxy.io
 +.aistudio.google.com
 +.algolia.net
@@ -150,6 +152,7 @@
 +.leonardo.ai
 +.livekit.cloud
 +.liveperson.net
++.llama.com
 +.lmstudio.ai
 +.lovart.ai
 +.lpsnmedia.net
@@ -192,6 +195,7 @@
 +.openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 +.openaicom.imgix.net
 +.openaicomproductionae4b.blob.core.windows.net
++.openaimerge.com
 +.openart.ai
 +.openclaw.ai
 +.opencode.ai
@@ -214,6 +218,7 @@
 +.replicate.com
 +.replika.com
 +.runwayml.com
++.searchgpt.com
 +.segment.io
 +.sentry.io
 +.servd-anthropic-website.b-cdn.net
@@ -235,6 +240,7 @@
 +.trae.ai
 +.tripo3d.ai
 +.typesafe.ai
++.vibes.ai
 +.webchannel-alkalimakersuite-pa.clients6.google.com
 +.windsurf.build
 +.windsurf.com
