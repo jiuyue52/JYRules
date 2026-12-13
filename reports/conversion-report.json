@@ -27,8 +27,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/CRules/refs/heads/mihomo/resources/rules/ai.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 39,
-          "accepted_rules_before_deduplication": 39,
+          "candidate_rules": 45,
+          "accepted_rules_before_deduplication": 45,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -49,18 +49,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 271,
+        "source_rules_after_semantic_deduplication": 277,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 271,
+        "main_rules": 277,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 347,
+          "input_rules": 353,
           "exact_duplicates_removed": 2,
           "parent_covered_removed": 74,
           "semantic_merges": 0,
-          "output_rules": 271
+          "output_rules": 277
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -79,15 +79,15 @@
           "path": "rules/domain/AI_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 271,
-          "sha256": "e31fbf3cc26ac2fe365ae9aecdd045343917dbeebe517867128bc4ad59e67f59"
+          "rules": 277,
+          "sha256": "361afba888052285e3b01194200fdb8f7260376e0fa91ea5287ad11ddb300140"
         },
         {
           "path": "rules/domain/AI_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 271,
-          "sha256": "8475e33d41661025a9454891d70042a2c7fad48e9f64c3955cf286c995cafcf3"
+          "rules": 277,
+          "sha256": "94adbca174a4a79648b5950cb70e6d32153a5898ab92dc90b32a6548d64fd507"
         }
       ]
     },
@@ -215,26 +215,26 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 106337,
-          "accepted_rules_before_deduplication": 106337,
+          "candidate_rules": 106286,
+          "accepted_rules_before_deduplication": 106286,
           "rejected_rules": 0,
           "rejected": {}
         }
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 106538,
+        "source_rules_after_semantic_deduplication": 106487,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 106538,
+        "main_rules": 106487,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 107386,
+          "input_rules": 107335,
           "exact_duplicates_removed": 654,
           "parent_covered_removed": 194,
           "semantic_merges": 0,
-          "output_rules": 106538
+          "output_rules": 106487
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -253,15 +253,15 @@
           "path": "rules/domain/CN_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 106538,
-          "sha256": "696dfb960d36a9074faf552eac82bbecf431b9a6adab26f703776151ee2e0de6"
+          "rules": 106487,
+          "sha256": "0e10b91958042ac5c593a672f5f105b381cfe25362c0318680ae67bb81a11578"
         },
         {
           "path": "rules/domain/CN_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 106538,
-          "sha256": "1287701919f30d12597e38102ce0ee72667a3586ef4b5d95daad654f7c89e1df"
+          "rules": 106487,
+          "sha256": "413f9690357f9c66813857dc566d7fc8cd58b04af5de025664147ff0ef385ca0"
         }
       ]
     },
@@ -281,8 +281,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3865,
-          "accepted_rules_before_deduplication": 3865,
+          "candidate_rules": 3863,
+          "accepted_rules_before_deduplication": 3863,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -295,8 +295,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1292,
-          "accepted_rules_before_deduplication": 1292,
+          "candidate_rules": 1291,
+          "accepted_rules_before_deduplication": 1291,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -309,8 +309,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/imduaky/geoip/refs/heads/release/mrs/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 21516,
-          "accepted_rules_before_deduplication": 21516,
+          "candidate_rules": 21522,
+          "accepted_rules_before_deduplication": 21522,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -335,10 +335,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/5fece913-0882-4099-9c90-4bea1f6e7031",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/82e0f240-4208-4cc4-a552-cac2fdfdff8f",
           "detected_format": "mrs",
-          "candidate_rules": 6106,
-          "accepted_rules_before_deduplication": 6106,
+          "candidate_rules": 9493,
+          "accepted_rules_before_deduplication": 9493,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -351,8 +351,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4140,
-          "accepted_rules_before_deduplication": 4140,
+          "candidate_rules": 4139,
+          "accepted_rules_before_deduplication": 4139,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -365,8 +365,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1290,
-          "accepted_rules_before_deduplication": 1290,
+          "candidate_rules": 1291,
+          "accepted_rules_before_deduplication": 1291,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -388,18 +388,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 17397,
+        "source_rules_after_semantic_deduplication": 19081,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 17397,
+        "main_rules": 19081,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 46273,
-          "exact_duplicates_removed": 19791,
-          "parent_covered_removed": 8104,
-          "semantic_merges": 981,
-          "output_rules": 17397
+          "input_rules": 49663,
+          "exact_duplicates_removed": 18540,
+          "parent_covered_removed": 11347,
+          "semantic_merges": 695,
+          "output_rules": 19081
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -418,15 +418,15 @@
           "path": "rules/ip/CN_IP.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 17397,
-          "sha256": "647ea0e634dca17326ec78f9d6859c53ca21b6e48d1335d7c82a57d3243594a3"
+          "rules": 19081,
+          "sha256": "31bfada1528d836977f5c4337d794d88d487fbc72071e53f919dc4ee17323c99"
         },
         {
           "path": "rules/ip/CN_IP.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 17397,
-          "sha256": "d06910c51b4ad7a9833ba0c0464faffb793f37f8b798ecf462dd7a9c18513995"
+          "rules": 19081,
+          "sha256": "fe68feb23fec15b972ee84648f313fc6b77997601143f5b16c72100ed405ad11"
         },
         {
           "path": "rules/ip/NO_CN_IP.mrs",
@@ -460,8 +460,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3865,
-          "accepted_rules_before_deduplication": 3865,
+          "candidate_rules": 3863,
+          "accepted_rules_before_deduplication": 3863,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -474,8 +474,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1292,
-          "accepted_rules_before_deduplication": 1292,
+          "candidate_rules": 1291,
+          "accepted_rules_before_deduplication": 1291,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -488,8 +488,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/imduaky/geoip/refs/heads/release/mrs/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 21516,
-          "accepted_rules_before_deduplication": 21516,
+          "candidate_rules": 21522,
+          "accepted_rules_before_deduplication": 21522,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -502,8 +502,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 9374,
-          "accepted_rules_before_deduplication": 9374,
+          "candidate_rules": 9373,
+          "accepted_rules_before_deduplication": 9373,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -528,10 +528,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/5fece913-0882-4099-9c90-4bea1f6e7031",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/82e0f240-4208-4cc4-a552-cac2fdfdff8f",
           "detected_format": "mrs",
-          "candidate_rules": 6106,
-          "accepted_rules_before_deduplication": 6106,
+          "candidate_rules": 9493,
+          "accepted_rules_before_deduplication": 9493,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -544,8 +544,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4140,
-          "accepted_rules_before_deduplication": 4140,
+          "candidate_rules": 4139,
+          "accepted_rules_before_deduplication": 4139,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -558,8 +558,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1290,
-          "accepted_rules_before_deduplication": 1290,
+          "candidate_rules": 1291,
+          "accepted_rules_before_deduplication": 1291,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -581,18 +581,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 12026,
+        "source_rules_after_semantic_deduplication": 12060,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 12027,
+        "main_rules": 12061,
         "removed_source_rules": 0,
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 55647,
-          "exact_duplicates_removed": 23921,
-          "parent_covered_removed": 19164,
-          "semantic_merges": 536,
-          "output_rules": 12026
+          "input_rules": 59036,
+          "exact_duplicates_removed": 26297,
+          "parent_covered_removed": 20159,
+          "semantic_merges": 520,
+          "output_rules": 12060
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -622,15 +622,15 @@
           "path": "rules/ip/CN_IP_full.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 12027,
-          "sha256": "c07490410cdbb2cdabb935476f35ef96e122743216f6d7024d0ba28fbb8e6161"
+          "rules": 12061,
+          "sha256": "7823a9ec26e8ecdd0cad0fa5c9af91986ffc44c64ac2b182870e17397021f7ad"
         },
         {
           "path": "rules/ip/CN_IP_full.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 12027,
-          "sha256": "9b26f096f1b30594c0bc74d9e07300f2a7fcb7c223c1d5f16434a400f3b34124"
+          "rules": 12061,
+          "sha256": "69d2a1281e85c621bab454589404e0e7fb92eaa00d5ea3131bfc75f9cd2a7e85"
         },
         {
           "path": "rules/ip/NO_CN_IP_full.mrs",
@@ -664,8 +664,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4140,
-          "accepted_rules_before_deduplication": 4140,
+          "candidate_rules": 4139,
+          "accepted_rules_before_deduplication": 4139,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -678,8 +678,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1290,
-          "accepted_rules_before_deduplication": 1290,
+          "candidate_rules": 1291,
+          "accepted_rules_before_deduplication": 1291,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -732,14 +732,14 @@
           "format": "mrs",
           "behavior": "ipcidr",
           "rules": 5430,
-          "sha256": "cfaff0e0ad378d72a18da0ccaee0bd447e66f1a0601e0f0b4e7fcaead8c44f1e"
+          "sha256": "38bbb59af5e79155ef3a6025e2c1d7085db6f2c2d9482a3973b06edb49a7ccea"
         },
         {
           "path": "rules/ip/CN_IP_min.txt",
           "format": "text",
           "behavior": "ipcidr",
           "rules": 5430,
-          "sha256": "acd0dad49ee05136c5329fd6c4226ba122836d135e52d6450e0887075fede8aa"
+          "sha256": "e618c22ccb2b3f4fbc8acdc982f92b7311a480dbc1976224dad2d8d01204e401"
         },
         {
           "path": "rules/ip/NO_CN_IP_min.mrs",
@@ -771,7 +771,7 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/147c796e-f7ae-4f1f-aefc-cafc4689d8ee",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/ed9f36d9-2aac-4384-9042-74aabc748b34",
           "detected_format": "mrs",
           "candidate_rules": 891,
           "accepted_rules_before_deduplication": 891,
@@ -1185,28 +1185,28 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/e2871d37-9448-4cc2-878a-cac3fc0bd7cd",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/d6d10a1b-5787-4ac9-96a3-7028e1e1d837",
           "detected_format": "mrs",
-          "candidate_rules": 25886,
-          "accepted_rules_before_deduplication": 25886,
+          "candidate_rules": 25888,
+          "accepted_rules_before_deduplication": 25888,
           "rejected_rules": 0,
           "rejected": {}
         }
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 35006,
+        "source_rules_after_semantic_deduplication": 35007,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 35006,
+        "main_rules": 35007,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 62241,
-          "exact_duplicates_removed": 19636,
+          "input_rules": 62243,
+          "exact_duplicates_removed": 19637,
           "parent_covered_removed": 7599,
           "semantic_merges": 0,
-          "output_rules": 35006
+          "output_rules": 35007
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1225,15 +1225,15 @@
           "path": "rules/domain/Proxy_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 35006,
-          "sha256": "3744a46c4a551507fde3919bb9bd91595b862b6644027bdfaf3d307b9c8173c4"
+          "rules": 35007,
+          "sha256": "9e516cd434f0a551f885aa85b82541a69ddedef2c2442971a83e23143fcf935e"
         },
         {
           "path": "rules/domain/Proxy_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 35006,
-          "sha256": "726acddd91ce913db4c2712c8db89a64949bf9b7533b419b577a1a7ddabb2b39"
+          "rules": 35007,
+          "sha256": "201efa9ab7fbcc6f1614d266089020f85f3ab6f810547a6ba5130beb337bc4b7"
         }
       ]
     },
