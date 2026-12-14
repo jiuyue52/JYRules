@@ -220,6 +220,8 @@
 +.production-copilot-host-westus.webpubsub.azure.com
 +.production-openaicom-storage.azureedge.net
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.replicate.com
 +.replika.com
 +.runwayml.com
