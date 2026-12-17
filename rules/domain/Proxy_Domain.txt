@@ -24040,6 +24040,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
