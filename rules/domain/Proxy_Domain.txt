@@ -5492,9 +5492,12 @@
 +.adp.com
 +.adporn.cc
 +.adpornu.xyz
++.ads-pixiv.net
 +.ads-twitter.com
 +.adsafeprotected.com
 +.adsense.com
++.adsensecustomsearchads.com
++.adsenseformobileapps.com
 +.adskcloud.com
 +.adskcloud.net
 +.adskeng.net
@@ -5570,6 +5573,10 @@
 +.adventuresbydisney.com
 +.advertfan.com
 +.advertisercommunity.com
++.advertiserscommunity.com
++.adwords-community.com
++.adwords.com
++.adwordsexpress.com
 +.adx.promo
 +.ae
 +.ae-ad-1.myhuaweicloud.com
@@ -6433,6 +6440,8 @@
 +.aporntv.com
 +.apornvideo.com
 +.app
++.app-ads-services.com
++.app-analytics-services-att.com
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -8828,6 +8837,7 @@
 +.bluefuli.email
 +.bluehatil.com
 +.bluehatnights.com
++.bluekai.com
 +.bluemix.com
 +.bluemix.net
 +.bluemv.net
@@ -10704,7 +10714,6 @@
 +.click-url.com
 +.clickme.net
 +.clickserve.cc-dt.com
-+.clickserver.googleads.com
 +.climate-server.com
 +.cline.bot
 +.clinical-videos.com
@@ -10864,7 +10873,6 @@
 +.cn.streetvoice.com
 +.cn02.me
 +.cn1.iuiu.com
-+.cnappinstall.googleadapis.com
 +.cnbc.com
 +.cnbccouncils.com
 +.cnbcfm.com
@@ -11036,7 +11044,6 @@
 +.contactossexoecuador.com
 +.containersonaws.com
 +.contechacademy.com
-+.content.googleadapis.com
 +.contentful.com
 +.contentsquare.net
 +.contest.com
@@ -12315,6 +12322,7 @@
 +.doubibackup.com
 +.doubiyunbackup.com
 +.doubleclick-cn.net
++.doubleclick.com
 +.doubleclick.net
 +.doublehop.me
 +.doublethinklab.org
@@ -15839,6 +15847,9 @@
 +.google.org
 +.google.ventures
 +.googleacquisitionmigration.com
++.googleadapis.com
++.googleads-cn.com
++.googleads.com
 +.googleadservices-cn.com
 +.googleadservices.com
 +.googleanalytics.com
@@ -17958,6 +17969,7 @@
 +.ilulu.fun
 +.ilulu.live
 +.im
++.im-apps.net
 +.imac-apple.com
 +.imac-applecomputer.com
 +.imac.co
@@ -20093,6 +20105,7 @@
 +.laddervpn.com
 +.laddervpn.net
 +.ladies.com
++.ladsp.com
 +.ladybaba.net
 +.ladyboygold.com
 +.ladyboypornonly.com
@@ -22020,6 +22033,7 @@
 +.mobileporngames.com
 +.mobilepornmovies.com
 +.mobilevrxxx.com
++.mobilism.org
 +.mobmyanmar.com
 +.mobypicture.com
 +.mocha600.com
@@ -22526,6 +22540,7 @@
 +.my9nj.com
 +.myaccountglobalcash.com
 +.myactimes.com
++.myadx.net
 +.myamateurgirls.net
 +.myamateurtv.com
 +.myanimelist.net
@@ -23004,6 +23019,7 @@
 +.nejm.org
 +.nekoslovakia.net
 +.nekoxxx.com
++.nelreports.net
 +.nemesis2.qx.net
 +.nenastran.com
 +.nencao91.com
@@ -25936,6 +25952,7 @@
 +.qviut.com
 +.qw56.cc
 +.qwant.com
++.qwapi.com
 +.qwe328.com
 +.qwen.com
 +.qxbbs.org
@@ -26697,6 +26714,8 @@
 +.samsclub
 +.samsung
 +.samsung.com
++.samsungadhub.com
++.samsungads.com
 +.samsungapps.com
 +.samsungcloud.com
 +.samsungconsent.com
@@ -27068,6 +27087,7 @@
 +.services-apple.net
 +.services-exchange.com
 +.serviceshp.com
++.serving-sys.com
 +.serviporno.com
 +.sesawe.net
 +.sese-333.com
@@ -27869,6 +27889,7 @@
 +.snail.com
 +.snap-dev.net
 +.snap.com
++.snapads.com
 +.snapchat.com
 +.snapdragon.cn
 +.snapdragonbooth.com
@@ -27902,6 +27923,7 @@
 +.socailcam.com
 +.socalbmw.com
 +.soccermatchpass.com
++.socdm.com
 +.social
 +.social.com
 +.social.datalabour.com
@@ -29953,6 +29975,7 @@
 +.tubeislam.com
 +.tubelombia.net
 +.tubemature.tv
++.tubemogul.com
 +.tubemovies4k.com
 +.tubeorigin.com
 +.tubepatrol.org
@@ -31463,6 +31486,8 @@
 +.webtoons.com
 +.webtoonscorp.com
 +.webtype.com
++.webvisor.com
++.webvisor.org
 +.webwarper.net
 +.webworkerdaily.com
 +.wechatlawsuit.com
@@ -33783,6 +33808,7 @@
 +.yabox9.com
 +.yaddal.tv
 +.yadori.club
++.yads.tech
 +.yaeby.info
 +.yaeby.pro
 +.yageys.com
@@ -33832,8 +33858,10 @@
 +.yandexcom.net
 +.yandexdataschool.com
 +.yandexgo.com
++.yandexmetrica.com
 +.yandexwebcache.net
 +.yanghengjun.com
++.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
 +.yango-tech.com
@@ -34945,6 +34973,7 @@ adobeereg.com
 agb9r0ad.qllfkl.com
 aurora-customization-usw2.lithium.com
 bbs.boingboing.net
+browser-intake-datadoghq.com
 bybit.ada.support
 cbsi.live.ott.irdeto.com
 cbsplaylistserver.aws.syncbak.com
@@ -34982,6 +35011,7 @@ ntp5.ntp-servers.net
 ntp6.ntp-servers.net
 ntp7.ntp-servers.net
 ood.opsource.net
+openai.qualtrics.com
 public-us-pingsx.api.clonoth.com
 q676790b.pmhcjk.com
 rink.hockeyapp.net
