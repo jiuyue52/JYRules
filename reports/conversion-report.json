@@ -41,26 +41,26 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/666OS/rules/release/mihomo/domain/AI.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 310,
-          "accepted_rules_before_deduplication": 310,
+          "candidate_rules": 322,
+          "accepted_rules_before_deduplication": 322,
           "rejected_rules": 0,
           "rejected": {}
         }
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 279,
+        "source_rules_after_semantic_deduplication": 285,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 279,
+        "main_rules": 285,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 355,
+          "input_rules": 367,
           "exact_duplicates_removed": 2,
-          "parent_covered_removed": 74,
+          "parent_covered_removed": 80,
           "semantic_merges": 0,
-          "output_rules": 279
+          "output_rules": 285
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -79,15 +79,15 @@
           "path": "rules/domain/AI_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 279,
-          "sha256": "f8b81486d4ef4bc64deca733af151e8be4a48d9c7d91fa5cdf5a24f4ba6ae194"
+          "rules": 285,
+          "sha256": "2eeda0936083d39a5a10abdbf248cfbb4a67b0796e9bd2f3944e19461c57ecb9"
         },
         {
           "path": "rules/domain/AI_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 279,
-          "sha256": "1b690070f0e2d4f4d2708ac8e92d58046292f7e968f5919a0cdfe8a4d9e6b4cb"
+          "rules": 285,
+          "sha256": "710932034191687d3cb141bb3bf3af4b95bdf65ee05152a47be52a2a7d51dae0"
         }
       ]
     },
@@ -295,8 +295,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1346,
-          "accepted_rules_before_deduplication": 1346,
+          "candidate_rules": 1329,
+          "accepted_rules_before_deduplication": 1329,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -395,9 +395,9 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 50112,
-          "exact_duplicates_removed": 18829,
-          "parent_covered_removed": 11129,
+          "input_rules": 50095,
+          "exact_duplicates_removed": 18862,
+          "parent_covered_removed": 11079,
           "semantic_merges": 672,
           "output_rules": 19482
         },
@@ -474,8 +474,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1346,
-          "accepted_rules_before_deduplication": 1346,
+          "candidate_rules": 1329,
+          "accepted_rules_before_deduplication": 1329,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -588,9 +588,9 @@
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 59500,
-          "exact_duplicates_removed": 26587,
-          "parent_covered_removed": 20305,
+          "input_rules": 59483,
+          "exact_duplicates_removed": 26620,
+          "parent_covered_removed": 20255,
           "semantic_merges": 499,
           "output_rules": 12109
         },
