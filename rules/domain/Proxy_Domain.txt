@@ -15919,6 +15919,7 @@
 +.gopivotal.com
 +.gopivotal.net
 +.goporngate.com
++.goqsystem.com
 +.goragay.com
 +.gordonmoore.com
 +.gorecenter.com
@@ -20681,6 +20682,7 @@
 +.lotte
 +.loufenggong.com
 +.louisvuitton.com
++.lovableproject.com
 +.love4porn.com
 +.love6.tv
 +.love6av.com
@@ -27394,6 +27396,7 @@
 +.sha2333.com
 +.sha3399.com
 +.shadbase.com
++.shadcn.com
 +.shadeyouvpn.com
 +.shadowcomplex.com
 +.shadowfly.co
@@ -30589,6 +30592,7 @@
 +.v-av.com
 +.v.aikanbot.com
 +.v.recipes
++.v0.com
 +.v0307.com
 +.v11av.xyz
 +.v11av209.xyz
@@ -30734,7 +30738,9 @@
 +.vepornhd.club
 +.veporno.net
 +.vercel-dns.com
++.vercel-insights.com
 +.vercel-status.com
++.vercel-storage.com
 +.vercel.blog
 +.vercel.com
 +.vercel.events

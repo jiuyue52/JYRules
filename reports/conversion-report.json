@@ -323,8 +323,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/CRules/refs/heads/mihomo/resources/rules/cn_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 8410,
-          "accepted_rules_before_deduplication": 8410,
+          "candidate_rules": 8266,
+          "accepted_rules_before_deduplication": 8266,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -388,18 +388,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 19482,
+        "source_rules_after_semantic_deduplication": 19499,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 19482,
+        "main_rules": 19499,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 50095,
-          "exact_duplicates_removed": 18862,
-          "parent_covered_removed": 11079,
-          "semantic_merges": 672,
-          "output_rules": 19482
+          "input_rules": 49951,
+          "exact_duplicates_removed": 18860,
+          "parent_covered_removed": 10945,
+          "semantic_merges": 647,
+          "output_rules": 19499
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -418,15 +418,15 @@
           "path": "rules/ip/CN_IP.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 19482,
-          "sha256": "b1f01548074f5870afe185a29d996db37c75c94bfb095fafd645e3d3cdead46f"
+          "rules": 19499,
+          "sha256": "d081832e252f7ebe05e824bd5ef5c48e6c9ce804a962ea3eebd77b8a2c400c74"
         },
         {
           "path": "rules/ip/CN_IP.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 19482,
-          "sha256": "bf9d7d8027f7034ac2059c2a8cedfa25a91e00db400432c0d2b58647e6d5f681"
+          "rules": 19499,
+          "sha256": "b2d0851fda4a9ab06feb1068b968611435b73ce0dd1a20425033c141a8d062e8"
         },
         {
           "path": "rules/ip/NO_CN_IP.mrs",
@@ -502,8 +502,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 9388,
-          "accepted_rules_before_deduplication": 9388,
+          "candidate_rules": 9390,
+          "accepted_rules_before_deduplication": 9390,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -516,8 +516,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/CRules/refs/heads/mihomo/resources/rules/cn_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 8410,
-          "accepted_rules_before_deduplication": 8410,
+          "candidate_rules": 8266,
+          "accepted_rules_before_deduplication": 8266,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -581,18 +581,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 12109,
+        "source_rules_after_semantic_deduplication": 12134,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 12110,
+        "main_rules": 12135,
         "removed_source_rules": 0,
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 59483,
+          "input_rules": 59341,
           "exact_duplicates_removed": 26620,
-          "parent_covered_removed": 20255,
-          "semantic_merges": 499,
-          "output_rules": 12109
+          "parent_covered_removed": 20117,
+          "semantic_merges": 470,
+          "output_rules": 12134
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -622,15 +622,15 @@
           "path": "rules/ip/CN_IP_full.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 12110,
-          "sha256": "8d62b0a11acf127e36b706ccbe49f0d889bf72d8295f075e22b48ae4a36d9e15"
+          "rules": 12135,
+          "sha256": "2958b32ee48514a4e754797246c9e2ae507d2c2c9ce30abe4ee6ae7a9c9fd6bc"
         },
         {
           "path": "rules/ip/CN_IP_full.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 12110,
-          "sha256": "cbc2f3d7b372eae8b4e9b8932ce53f4aaf7acd3bc8c951117b5af21db81360e1"
+          "rules": 12135,
+          "sha256": "38767d86c7292fbe7b43473e389565ef935a47a199bda2e2f15b891a13a9a6f2"
         },
         {
           "path": "rules/ip/NO_CN_IP_full.mrs",
@@ -1173,8 +1173,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/geolocation-!cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 35122,
-          "accepted_rules_before_deduplication": 35122,
+          "candidate_rules": 35128,
+          "accepted_rules_before_deduplication": 35128,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1195,18 +1195,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 35042,
+        "source_rules_after_semantic_deduplication": 35048,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 35042,
+        "main_rules": 35048,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 62292,
+          "input_rules": 62298,
           "exact_duplicates_removed": 19645,
           "parent_covered_removed": 7605,
           "semantic_merges": 0,
-          "output_rules": 35042
+          "output_rules": 35048
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1225,15 +1225,15 @@
           "path": "rules/domain/Proxy_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 35042,
-          "sha256": "42f773bee73c28fdd63edaa56154aec7dd36f221d2d5de96ee400d8731cf1c75"
+          "rules": 35048,
+          "sha256": "58a338ad220649889aa0a60277cc54f20f9fa620d6f3952f251437e66136e3ee"
         },
         {
           "path": "rules/domain/Proxy_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 35042,
-          "sha256": "55624e8c1c211993b6d5ea5c1bcc7237d8b919edc6d1928c8a2584c9d251626e"
+          "rules": 35048,
+          "sha256": "c65c7b65351ebe9177d755eaf7760076b53ab23f99b8f61c73f32099f164e7ec"
         }
       ]
     },
