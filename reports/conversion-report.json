@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "mihomo_version": "alpha-ea83ce8",
+  "mihomo_version": "alpha-9417623",
   "summary": {
     "task_definitions": 14,
     "enabled_tasks": 14,
@@ -215,26 +215,26 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 106201,
-          "accepted_rules_before_deduplication": 106201,
+          "candidate_rules": 106114,
+          "accepted_rules_before_deduplication": 106114,
           "rejected_rules": 0,
           "rejected": {}
         }
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 106401,
+        "source_rules_after_semantic_deduplication": 106314,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 106401,
+        "main_rules": 106314,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 107248,
+          "input_rules": 107161,
           "exact_duplicates_removed": 653,
           "parent_covered_removed": 194,
           "semantic_merges": 0,
-          "output_rules": 106401
+          "output_rules": 106314
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -253,15 +253,15 @@
           "path": "rules/domain/CN_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 106401,
-          "sha256": "3486dfb732439f30acd4b04d59a7e90eb0d8304d2ec613da3e869cfd8a8974f7"
+          "rules": 106314,
+          "sha256": "7512550c579ce0a65ba733f8a6ae3e3d108cc8bde24cec9689dfe512ca8e4d14"
         },
         {
           "path": "rules/domain/CN_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 106401,
-          "sha256": "269f6d080e031b7cf6e445c319b0c365e7a0a6c5d38c691b28eae0cead2d5868"
+          "rules": 106314,
+          "sha256": "18029adb141f32fe2f50d4114f76f30e242937ccca68d1c05910a8c74c73a9b8"
         }
       ]
     },
@@ -281,8 +281,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3856,
-          "accepted_rules_before_deduplication": 3856,
+          "candidate_rules": 3855,
+          "accepted_rules_before_deduplication": 3855,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -395,8 +395,8 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 49904,
-          "exact_duplicates_removed": 18827,
+          "input_rules": 49903,
+          "exact_duplicates_removed": 18826,
           "parent_covered_removed": 10924,
           "semantic_merges": 647,
           "output_rules": 19506
@@ -460,8 +460,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3856,
-          "accepted_rules_before_deduplication": 3856,
+          "candidate_rules": 3855,
+          "accepted_rules_before_deduplication": 3855,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -502,8 +502,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 9390,
-          "accepted_rules_before_deduplication": 9390,
+          "candidate_rules": 9402,
+          "accepted_rules_before_deduplication": 9402,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -588,9 +588,9 @@
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 59294,
-          "exact_duplicates_removed": 26587,
-          "parent_covered_removed": 20100,
+          "input_rules": 59305,
+          "exact_duplicates_removed": 26595,
+          "parent_covered_removed": 20103,
           "semantic_merges": 470,
           "output_rules": 12137
         },
@@ -1173,8 +1173,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/geolocation-!cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 35128,
-          "accepted_rules_before_deduplication": 35128,
+          "candidate_rules": 35154,
+          "accepted_rules_before_deduplication": 35154,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1195,18 +1195,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 35048,
+        "source_rules_after_semantic_deduplication": 35074,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 35048,
+        "main_rules": 35074,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 62298,
+          "input_rules": 62324,
           "exact_duplicates_removed": 19645,
           "parent_covered_removed": 7605,
           "semantic_merges": 0,
-          "output_rules": 35048
+          "output_rules": 35074
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1225,15 +1225,15 @@
           "path": "rules/domain/Proxy_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 35048,
-          "sha256": "58a338ad220649889aa0a60277cc54f20f9fa620d6f3952f251437e66136e3ee"
+          "rules": 35074,
+          "sha256": "9f0621d02746146a5fd9edff395e26532cd78fac753324c4aa5428824a73595f"
         },
         {
           "path": "rules/domain/Proxy_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 35048,
-          "sha256": "c65c7b65351ebe9177d755eaf7760076b53ab23f99b8f61c73f32099f164e7ec"
+          "rules": 35074,
+          "sha256": "e9fecbd48c31a4aa4b7feb40fd9279b84ea61788ee9580af0c75c1ff261e1d8a"
         }
       ]
     },
