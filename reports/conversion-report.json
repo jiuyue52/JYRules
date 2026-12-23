@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "mihomo_version": "alpha-44c4b9e",
+  "mihomo_version": "alpha-6256b43",
   "summary": {
     "task_definitions": 14,
     "enabled_tasks": 14,
@@ -295,8 +295,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1310,
-          "accepted_rules_before_deduplication": 1310,
+          "candidate_rules": 1293,
+          "accepted_rules_before_deduplication": 1293,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -395,9 +395,9 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 49484,
-          "exact_duplicates_removed": 18831,
-          "parent_covered_removed": 11016,
+          "input_rules": 49467,
+          "exact_duplicates_removed": 18833,
+          "parent_covered_removed": 10997,
           "semantic_merges": 658,
           "output_rules": 18979
         },
@@ -474,8 +474,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1310,
-          "accepted_rules_before_deduplication": 1310,
+          "candidate_rules": 1293,
+          "accepted_rules_before_deduplication": 1293,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -588,9 +588,9 @@
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 58874,
-          "exact_duplicates_removed": 26585,
-          "parent_covered_removed": 19686,
+          "input_rules": 58857,
+          "exact_duplicates_removed": 26587,
+          "parent_covered_removed": 19667,
           "semantic_merges": 481,
           "output_rules": 12122
         },
