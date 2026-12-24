@@ -1,4 +1,5 @@
 +.1drv.com
++.1drv.ms
 +.21vbc.com
 +.21vbluecloud.com
 +.21vbluecloud.net
@@ -483,9 +484,12 @@
 +.officeppe.net
 +.officewebapps.cn
 +.omniroot.com
-+.onedrive
++.onedrive.co
++.onedrive.co.uk
 +.onedrive.com
-+.onedriveupdater
++.onedrive.eu
++.onedrive.net
++.onedrive.org
 +.onenote.com
 +.onenote.net
 +.onestore.ms
@@ -549,7 +553,6 @@
 +.sovcloud-usercontent.cn
 +.sovcloud.cn
 +.spo-msedge.net
-+.spoprod-a.akamaihd.net
 +.sprinklesapp.com
 +.sqlserveronlinux.com
 +.staffhub.ms
