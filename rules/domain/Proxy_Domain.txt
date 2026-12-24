@@ -8578,6 +8578,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.biz
 +.binancezh.cc
@@ -11768,6 +11769,7 @@
 +.delltechnologiesworld.com
 +.deloitte
 +.delta
++.delta-dubbing.online
 +.delvenetworks.com
 +.dem32.com
 +.dem37.com
@@ -26237,6 +26239,7 @@
 +.redditspace.com
 +.redditstatic.com
 +.redditstatus.com
++.reddituploads.com
 +.redfaptube.com
 +.redfin.com
 +.redgifs.com
@@ -30762,6 +30765,7 @@
 +.veporn.com
 +.vepornhd.club
 +.veporno.net
++.vercel-analytics.com
 +.vercel-dns.com
 +.vercel-insights.com
 +.vercel-status.com
@@ -30769,6 +30773,7 @@
 +.vercel.blog
 +.vercel.com
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.store
