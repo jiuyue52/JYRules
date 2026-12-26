@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "mihomo_version": "alpha-a7491bf",
+  "mihomo_version": "alpha-1014944",
   "summary": {
     "task_definitions": 14,
     "enabled_tasks": 14,
@@ -201,8 +201,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/non_ip/domestic.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 877,
-          "accepted_rules_before_deduplication": 877,
+          "candidate_rules": 879,
+          "accepted_rules_before_deduplication": 879,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -230,9 +230,9 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 107058,
-          "exact_duplicates_removed": 656,
-          "parent_covered_removed": 194,
+          "input_rules": 107060,
+          "exact_duplicates_removed": 657,
+          "parent_covered_removed": 195,
           "semantic_merges": 0,
           "output_rules": 106208
         },
@@ -295,8 +295,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1658,
-          "accepted_rules_before_deduplication": 1658,
+          "candidate_rules": 1305,
+          "accepted_rules_before_deduplication": 1305,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -395,9 +395,9 @@
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 48802,
-          "exact_duplicates_removed": 18792,
-          "parent_covered_removed": 11555,
+          "input_rules": 48449,
+          "exact_duplicates_removed": 18812,
+          "parent_covered_removed": 11182,
           "semantic_merges": 641,
           "output_rules": 17814
         },
@@ -474,8 +474,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1658,
-          "accepted_rules_before_deduplication": 1658,
+          "candidate_rules": 1305,
+          "accepted_rules_before_deduplication": 1305,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -588,9 +588,9 @@
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 58192,
-          "exact_duplicates_removed": 26545,
-          "parent_covered_removed": 18985,
+          "input_rules": 57839,
+          "exact_duplicates_removed": 26565,
+          "parent_covered_removed": 18612,
           "semantic_merges": 470,
           "output_rules": 12192
         },
