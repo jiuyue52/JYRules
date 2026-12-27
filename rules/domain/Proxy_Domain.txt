@@ -6293,6 +6293,7 @@
 +.annamilk.com
 +.annas-archive.org
 +.annatam.com
++.anntw.com
 +.annualpelvicexam.com
 +.annualreviews.org
 +.anobii.com
@@ -6863,6 +6864,7 @@
 +.asiaqualityfocus.com
 +.asiasociety.org
 +.asiatgp.com
++.asiatimes.com
 +.asjmapihost.cc
 +.ask.com
 +.askfacebook.net
@@ -10373,6 +10375,7 @@
 +.chess.com
 +.chesscomfiles.com
 +.chhongbi.org
++.chiangraitimes.com
 +.chianxv.buzz
 +.chicagolandbmw.com
 +.chickenkiller.com
@@ -16094,6 +16097,7 @@
 +.gumgum.com
 +.gumroad.com
 +.gun-world.net
++.gunosy.com
 +.gunsamerica.com
 +.gunsandammo.com
 +.gunzblazing.com
@@ -17634,6 +17638,7 @@
 +.i-book.net
 +.i-cable.com
 +.i-cablecomm.com
++.i-meihua.com
 +.i-o-u.info
 +.i-scmp.com
 +.i.111666.best
@@ -18595,6 +18600,7 @@
 +.izles.net
 +.izlesem.org
 +.izmirautodeskegitimleri.com
++.j-cast.com
 +.j09766.com
 +.j20cloud.xyz
 +.j2d8.com
@@ -23171,6 +23177,7 @@
 +.newsmax.com
 +.newsmaxtv.com
 +.newsnowfox.com
++.newspicks.com
 +.newssyndication.com
 +.newstamago.com
 +.newstapa.org
@@ -23270,6 +23277,7 @@
 +.niconico.com
 +.nie0.com
 +.nieai.me
++.nifty.com
 +.niftygateway.com
 +.night.livedoor.biz
 +.night06.live
@@ -27842,6 +27850,7 @@
 +.slinginternational.com
 +.slinkset.com
 +.slotbitches.com
++.slownews.com
 +.slutload.com
 +.slutmoonbeam.com
 +.sluts.xyz
@@ -27876,6 +27885,7 @@
 +.smarthide.com
 +.smartmailcloud.com
 +.smartnastran.com
++.smartnews.com
 +.smartone.com
 +.smartoneholdings.com
 +.smartonerobotics.com
@@ -29098,9 +29108,12 @@
 +.thaichix.com
 +.thaicn.com
 +.thaicuties.com
++.thaiexaminer.com
 +.thaigirls.net
 +.thaigirls100.net
 +.thaiheadlines.com
++.thaipbsworld.com
++.thaipublica.org
 +.thanksloyalty.com
 +.thawte.com
 +.thd
