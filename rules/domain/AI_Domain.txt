@@ -1,5 +1,7 @@
 +.agentclientprotocol.com
 +.ai.com
++.ai.dev
++.ai.google.dev
 +.ai.meta.com
 +.ai.studio
 +.aicode.clients.google.com
@@ -35,6 +37,7 @@
 +.artificialanalysis.ai
 +.auth0.com
 +.bard.google.com
++.bolt.new
 +.browser-intake-datadoghq.com
 +.cerebras.ai
 +.character.ai
@@ -153,6 +156,7 @@
 +.jules.google.com
 +.kimi.ai
 +.kiro.dev
++.kling.ai
 +.labs.google
 +.labs.google.com
 +.langchain.com
@@ -162,6 +166,9 @@
 +.liveperson.net
 +.llama.com
 +.lmstudio.ai
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.magnific.com
@@ -243,6 +250,8 @@
 +.stablediffusionweb.com
 +.stitch.withgoogle.com
 +.stripe.com
++.suno.ai
++.suno.com
 +.synthesia.io
 +.syntx.ai
 +.tabbit.ai
@@ -254,6 +263,8 @@
 +.tripo3d.ai
 +.typesafe.ai
 +.undetectable.ai
++.v0.app
++.v0.dev
 +.vibes.ai
 +.webchannel-alkalimakersuite-pa.clients.google.com
 +.webchannel-alkalimakersuite-pa.clients6.google.com
@@ -264,7 +275,6 @@
 +.youmind.com
 +.youmind.site
 +.zed.dev
-ai.google.dev
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
 apple-relay.apple.com
