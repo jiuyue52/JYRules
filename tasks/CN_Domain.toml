@@ -25,3 +25,10 @@ url = "https://github.com/appshubcc/bett-rules/raw/refs/heads/meta/geo/geosite/c
 format = "mrs"
 optional = true
 
+
+[[exclude]]
+name = "No-CN Domain"
+path = "LocalRules/exclude/CNDomain.txt"
+format = "text"
+optional = true
+
