@@ -5,8 +5,8 @@
     "task_definitions": 14,
     "enabled_tasks": 14,
     "disabled_tasks": 0,
-    "generated_files": 34,
-    "mrs_files": 17,
+    "generated_files": 36,
+    "mrs_files": 18,
     "partial_overlaps_retained": 0
   },
   "disabled": [],
@@ -221,12 +221,27 @@
           "rejected": {}
         }
       ],
-      "exclude": [],
+      "exclude": [
+        {
+          "name": "No-CN Domain",
+          "kind": "path",
+          "source": "LocalRules/exclude/CNDomain.txt",
+          "declared_format": "text",
+          "optional": true,
+          "status": "ok",
+          "final_source": "LocalRules/exclude/CNDomain.txt",
+          "detected_format": "text",
+          "candidate_rules": 1,
+          "accepted_rules_before_deduplication": 1,
+          "rejected_rules": 0,
+          "rejected": {}
+        }
+      ],
       "set_operations": {
         "source_rules_after_semantic_deduplication": 106208,
-        "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 106208,
-        "removed_source_rules": 0,
+        "exclude_rules_after_semantic_deduplication": 1,
+        "main_rules": 106207,
+        "removed_source_rules": 1,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
@@ -237,13 +252,15 @@
           "output_rules": 106208
         },
         "exclude_deduplication": {
-          "input_rules": 0,
+          "input_rules": 1,
           "exact_duplicates_removed": 0,
           "parent_covered_removed": 0,
           "semantic_merges": 0,
-          "output_rules": 0
+          "output_rules": 1
         },
-        "removed": [],
+        "removed": [
+          "+.dalao.net"
+        ],
         "converted": [],
         "partial_overlap_retained": [],
         "examples_truncated": false
@@ -253,15 +270,29 @@
           "path": "rules/domain/CN_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 106208,
-          "sha256": "8559b809e39997898a45ff20da4936acccfacd1d23c65e3cf3be459d91955c52"
+          "rules": 106207,
+          "sha256": "df4517fc6b3b6014cf584852361cca8b79ee4d791b0c6ac959269b4a970bb4eb"
         },
         {
           "path": "rules/domain/CN_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 106208,
-          "sha256": "578f6966f425278969b81628aa4d7e0872707f92998c018f851f2e81b020bed3"
+          "rules": 106207,
+          "sha256": "0c94a54fc69c59991b1ad9fb00d430caa6d0ce728f72f49895efcf7e3c8c1701"
+        },
+        {
+          "path": "rules/domain/NO_CN_Domain.mrs",
+          "format": "mrs",
+          "behavior": "domain",
+          "rules": 1,
+          "sha256": "564fce4fd74e674565b5089c88ed480744ac1be4adec7979ddb77ac87abd0cda"
+        },
+        {
+          "path": "rules/domain/NO_CN_Domain.txt",
+          "format": "text",
+          "behavior": "domain",
+          "rules": 1,
+          "sha256": "bc6fac534233faec47fcaf3a526ab398d6d95a27bfaecacb6890c4dd7b744833"
         }
       ]
     },
