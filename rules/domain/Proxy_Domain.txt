@@ -28418,6 +28418,7 @@
 +.steezylist.com
 +.steganos.com
 +.steganos.net
++.stel.com
 +.stellasora.global
 +.stepchina.com
 +.stepdaughter.love
@@ -30649,6 +30650,7 @@
 +.v2cross.com
 +.v2ex.co
 +.v2ex.com
++.v2ex.pro
 +.v2fly.org
 +.v2ny.com
 +.v2ph.com
@@ -34328,10 +34330,12 @@
 +.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.co
++.youtube.co.me
 +.youtube.com
 +.youtube.com.co
 +.youtube.me
 +.youtube.tv
++.youtubebrandcast.com
 +.youtubecisco.com
 +.youtubeeducation.com
 +.youtubefanfest.com
@@ -34339,7 +34343,9 @@
 +.youtubego.com
 +.youtubekids.com
 +.youtubemobilesupport.com
++.youtubemusic.com
 +.youtubers.me
++.youtubetv.com
 +.youtubeunblocked.live
 +.youtubewebproxy.com
 +.youversion.com
