@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "mihomo_version": "alpha-6d6c306",
+  "mihomo_version": "alpha-a3ef353",
   "summary": {
     "task_definitions": 14,
     "enabled_tasks": 14,
@@ -312,8 +312,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3863,
-          "accepted_rules_before_deduplication": 3863,
+          "candidate_rules": 3860,
+          "accepted_rules_before_deduplication": 3860,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -366,10 +366,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/7d2a3049-56a8-460f-b39e-a838a4b11198",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/5421ed52-bea0-4b55-8a0f-c4244120a6a2",
           "detected_format": "mrs",
-          "candidate_rules": 9547,
-          "accepted_rules_before_deduplication": 9547,
+          "candidate_rules": 9551,
+          "accepted_rules_before_deduplication": 9551,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -419,18 +419,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 17850,
+        "source_rules_after_semantic_deduplication": 17860,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 17850,
+        "main_rules": 17860,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 49189,
-          "exact_duplicates_removed": 18796,
-          "parent_covered_removed": 11875,
+          "input_rules": 49190,
+          "exact_duplicates_removed": 18794,
+          "parent_covered_removed": 11868,
           "semantic_merges": 668,
-          "output_rules": 17850
+          "output_rules": 17860
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -449,15 +449,15 @@
           "path": "rules/ip/CN_IP.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 17850,
-          "sha256": "bd7c5fff42b650d09b7815e898e98ad843eca8b4fe2e85940f37f22b262a2f1c"
+          "rules": 17860,
+          "sha256": "4bdb6135eaed010395e64a2d224e0aec7d1d9b55b1ca55eba53b8fd1fdd416e4"
         },
         {
           "path": "rules/ip/CN_IP.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 17850,
-          "sha256": "ea4f4f7573084e73f2bae8f021478b84f66014a6cff3d19d2a80fd55d71ad757"
+          "rules": 17860,
+          "sha256": "8d0f4834edeb3c8d88b604fb1748bc16806a40fa3823048d1c122cd0d9d9bace"
         },
         {
           "path": "rules/ip/NO_CN_IP.mrs",
@@ -491,8 +491,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 3863,
-          "accepted_rules_before_deduplication": 3863,
+          "candidate_rules": 3860,
+          "accepted_rules_before_deduplication": 3860,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -559,10 +559,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/7d2a3049-56a8-460f-b39e-a838a4b11198",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/5421ed52-bea0-4b55-8a0f-c4244120a6a2",
           "detected_format": "mrs",
-          "candidate_rules": 9547,
-          "accepted_rules_before_deduplication": 9547,
+          "candidate_rules": 9551,
+          "accepted_rules_before_deduplication": 9551,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -612,18 +612,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 12136,
+        "source_rules_after_semantic_deduplication": 12141,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 12137,
+        "main_rules": 12142,
         "removed_source_rules": 0,
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 58580,
-          "exact_duplicates_removed": 26551,
-          "parent_covered_removed": 19389,
+          "input_rules": 58581,
+          "exact_duplicates_removed": 26550,
+          "parent_covered_removed": 19386,
           "semantic_merges": 504,
-          "output_rules": 12136
+          "output_rules": 12141
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -653,15 +653,15 @@
           "path": "rules/ip/CN_IP_full.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 12137,
-          "sha256": "d2de10b9beffd443e5dbc3493c88f6a37c51ad88d8a046b22b8c088d3bb0cfe1"
+          "rules": 12142,
+          "sha256": "78e32edc60e5567f991eb19e2c3a7fc686289423be7c582f28ad1e2199166122"
         },
         {
           "path": "rules/ip/CN_IP_full.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 12137,
-          "sha256": "3ce71673a210a3e58713b8b8bfb8d96296872c0eec547ad9cc52e52c6007f950"
+          "rules": 12142,
+          "sha256": "68a08ba4296b3ac4ed5c1d4154f063efea933b9335eef9ac16df43685d03ef1e"
         },
         {
           "path": "rules/ip/NO_CN_IP_full.mrs",
@@ -802,10 +802,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/f0000d29-35fd-4dc0-8332-3bdffde1c8b2",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/eec1f405-3304-498f-972c-4a46103b64c3",
           "detected_format": "mrs",
-          "candidate_rules": 913,
-          "accepted_rules_before_deduplication": 913,
+          "candidate_rules": 914,
+          "accepted_rules_before_deduplication": 914,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -840,18 +840,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 913,
+        "source_rules_after_semantic_deduplication": 914,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 913,
+        "main_rules": 914,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 1035,
+          "input_rules": 1036,
           "exact_duplicates_removed": 121,
           "parent_covered_removed": 1,
           "semantic_merges": 0,
-          "output_rules": 913
+          "output_rules": 914
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -870,15 +870,15 @@
           "path": "rules/domain/Games_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 913,
-          "sha256": "b9e385f9867d37de152a32f2fc864abd66130fd3f66057555ccae69fa7d5daee"
+          "rules": 914,
+          "sha256": "6d12127d971bca5d6faf4c4360b7df7f86781b2eb099cc79a12ae19be1fc01b5"
         },
         {
           "path": "rules/domain/Games_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 913,
-          "sha256": "8b8e918353e305a44dc5c2df8d0592825acabbeeff7923b8658fbac169340623"
+          "rules": 914,
+          "sha256": "bae89e7f571faa85772c01531f5d4d11d9e7fe7ac69dbd70cc8ef718ce9a961a"
         }
       ]
     },
@@ -1044,8 +1044,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/microsoft.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 713,
-          "accepted_rules_before_deduplication": 713,
+          "candidate_rules": 714,
+          "accepted_rules_before_deduplication": 714,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1066,18 +1066,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 663,
+        "source_rules_after_semantic_deduplication": 665,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 663,
+        "main_rules": 665,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 793,
-          "exact_duplicates_removed": 58,
-          "parent_covered_removed": 72,
+          "input_rules": 794,
+          "exact_duplicates_removed": 59,
+          "parent_covered_removed": 70,
           "semantic_merges": 0,
-          "output_rules": 663
+          "output_rules": 665
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1096,15 +1096,15 @@
           "path": "rules/domain/Microsoft_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 663,
-          "sha256": "c1ff3fe2a92643e7cba16de2e47efa7bb16495e4b874749ed151323335457725"
+          "rules": 665,
+          "sha256": "168de5300c49396be63a9df9507b1856575ee82171d568283dbfe516e4cf31c2"
         },
         {
           "path": "rules/domain/Microsoft_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 663,
-          "sha256": "c7f5b5f047c7e71b1dda481b03d866bea846c432f6f67ba659bc406e93f7482b"
+          "rules": 665,
+          "sha256": "42387a78a1c5c84b4a30840828196f23d59e602b90ed24d6810eb64d301a1d2d"
         }
       ]
     },
@@ -1204,8 +1204,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/geolocation-!cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 35179,
-          "accepted_rules_before_deduplication": 35179,
+          "candidate_rules": 35183,
+          "accepted_rules_before_deduplication": 35183,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1216,28 +1216,28 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/4a81ef8c-7fd9-45be-b9d1-39d1f0503a44",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/f6f80661-5f03-41d7-907b-b4eebfa87417",
           "detected_format": "mrs",
-          "candidate_rules": 25983,
-          "accepted_rules_before_deduplication": 25983,
+          "candidate_rules": 25988,
+          "accepted_rules_before_deduplication": 25988,
           "rejected_rules": 0,
           "rejected": {}
         }
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 35099,
+        "source_rules_after_semantic_deduplication": 35103,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 35099,
+        "main_rules": 35103,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 62430,
-          "exact_duplicates_removed": 19684,
-          "parent_covered_removed": 7647,
+          "input_rules": 62439,
+          "exact_duplicates_removed": 19688,
+          "parent_covered_removed": 7648,
           "semantic_merges": 0,
-          "output_rules": 35099
+          "output_rules": 35103
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1256,15 +1256,15 @@
           "path": "rules/domain/Proxy_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 35099,
-          "sha256": "f217efaf2a58e773a33dce0f506ff2f52649f5376f7a553a9827f8f6cf3c0a9d"
+          "rules": 35103,
+          "sha256": "1e4cc0bd4009ed394c6b8d66b63baf86422d404f4ce81a32d815de5210a307ae"
         },
         {
           "path": "rules/domain/Proxy_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 35099,
-          "sha256": "ced38731bb8bbe8870499a56ad0abaaf2b1adeee82769c91fc961292f7d405b9"
+          "rules": 35103,
+          "sha256": "76ab734dbdc7ecbd39b7c8e3d8bce65eccce02795a036a3ca4f7ebbeff1403c7"
         }
       ]
     },
@@ -1410,8 +1410,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/hbo.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 65,
-          "accepted_rules_before_deduplication": 65,
+          "candidate_rules": 66,
+          "accepted_rules_before_deduplication": 66,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -1474,18 +1474,18 @@
       ],
       "exclude": [],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 560,
+        "source_rules_after_semantic_deduplication": 561,
         "exclude_rules_after_semantic_deduplication": 0,
-        "main_rules": 560,
+        "main_rules": 561,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 811,
+          "input_rules": 812,
           "exact_duplicates_removed": 245,
           "parent_covered_removed": 6,
           "semantic_merges": 0,
-          "output_rules": 560
+          "output_rules": 561
         },
         "exclude_deduplication": {
           "input_rules": 0,
@@ -1504,15 +1504,15 @@
           "path": "rules/domain/Stream_Domain.mrs",
           "format": "mrs",
           "behavior": "domain",
-          "rules": 560,
-          "sha256": "d91802c43ab2c1f2c56a8535881cc7ef1fcc80e1598525d502018935c265ce08"
+          "rules": 561,
+          "sha256": "bc215fd43b3785ed2786a9d0bee6e50a6b6fb38ea6091b40c3b714aaea46cd3a"
         },
         {
           "path": "rules/domain/Stream_Domain.txt",
           "format": "text",
           "behavior": "domain",
-          "rules": 560,
-          "sha256": "01920ac369bd3cd0bbe6748027f1f9b0c9ed130e9294505f37e6d66aa253d6ae"
+          "rules": 561,
+          "sha256": "bd7f154d3be577b7a28775a8931ab8ed899fd2845535212ea05c94d9947cb17e"
         }
       ]
     },

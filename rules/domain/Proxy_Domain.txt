@@ -18232,6 +18232,7 @@
 +.instv38.com
 +.insuyo.xyz
 +.int
++.int-azure-api.net
 +.intagram.com
 +.intagrm.com
 +.intc.com
@@ -22853,6 +22854,7 @@
 +.nanairo.co
 +.nanmuxuan.com
 +.nannyspy.com
++.nano.org
 +.nanojav.com
 +.nanopool.org
 +.nanrenbense.monster
@@ -30555,6 +30557,7 @@
 +.usvimosquito.com
 +.usvimosquitoproject.com
 +.utdstc.com
++.utopia.cool
 +.utopianpal.com
 +.utorrent.com
 +.uu3a.com
@@ -31771,6 +31774,7 @@
 +.windmillvpn.net
 +.windows
 +.windows-int.net
++.windows-ppe.net
 +.windows.com
 +.windows.net
 +.windowsazure.com
