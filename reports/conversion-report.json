@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "mihomo_version": "alpha-1b9d959",
+  "mihomo_version": "alpha-5b0deda",
   "summary": {
     "task_definitions": 14,
     "enabled_tasks": 14,
@@ -340,8 +340,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/imduaky/geoip/refs/heads/release/mrs/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 20734,
-          "accepted_rules_before_deduplication": 20734,
+          "candidate_rules": 20729,
+          "accepted_rules_before_deduplication": 20729,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -382,8 +382,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4102,
-          "accepted_rules_before_deduplication": 4102,
+          "candidate_rules": 4106,
+          "accepted_rules_before_deduplication": 4106,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -396,8 +396,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1312,
-          "accepted_rules_before_deduplication": 1312,
+          "candidate_rules": 1304,
+          "accepted_rules_before_deduplication": 1304,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -419,18 +419,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 17866,
+        "source_rules_after_semantic_deduplication": 17861,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 17866,
+        "main_rules": 17861,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 49204,
-          "exact_duplicates_removed": 18814,
-          "parent_covered_removed": 11864,
+          "input_rules": 49195,
+          "exact_duplicates_removed": 18806,
+          "parent_covered_removed": 11868,
           "semantic_merges": 660,
-          "output_rules": 17866
+          "output_rules": 17861
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -449,15 +449,15 @@
           "path": "rules/ip/CN_IP.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 17866,
-          "sha256": "2f28bfe9f98b513c72cf1f84a9cdb17be5af2c7cdad922f81e1a73d8aae7ff20"
+          "rules": 17861,
+          "sha256": "de8116925f092c04837cdcbcaa000f4ad68240847a1e3bcd3f0174c2cc9b72db"
         },
         {
           "path": "rules/ip/CN_IP.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 17866,
-          "sha256": "8ce9cc79af453fb3cc1eecdb686fd4e0f2091ae65473e8de34531006324b013a"
+          "rules": 17861,
+          "sha256": "f2c9947bbf1302686ea2e543c57e84e4daccd6fddae66226ffaec9794d933e05"
         },
         {
           "path": "rules/ip/NO_CN_IP.mrs",
@@ -519,8 +519,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/imduaky/geoip/refs/heads/release/mrs/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 20734,
-          "accepted_rules_before_deduplication": 20734,
+          "candidate_rules": 20729,
+          "accepted_rules_before_deduplication": 20729,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -575,8 +575,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4102,
-          "accepted_rules_before_deduplication": 4102,
+          "candidate_rules": 4106,
+          "accepted_rules_before_deduplication": 4106,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -589,8 +589,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1312,
-          "accepted_rules_before_deduplication": 1312,
+          "candidate_rules": 1304,
+          "accepted_rules_before_deduplication": 1304,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -612,18 +612,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 12141,
+        "source_rules_after_semantic_deduplication": 12132,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 12142,
+        "main_rules": 12133,
         "removed_source_rules": 0,
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 58589,
-          "exact_duplicates_removed": 26570,
-          "parent_covered_removed": 19396,
+          "input_rules": 58580,
+          "exact_duplicates_removed": 26562,
+          "parent_covered_removed": 19404,
           "semantic_merges": 482,
-          "output_rules": 12141
+          "output_rules": 12132
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -653,15 +653,15 @@
           "path": "rules/ip/CN_IP_full.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 12142,
-          "sha256": "576c50d3acc027624b615abb0f9bf32ba2f983f2b6884b053faae667caf56f26"
+          "rules": 12133,
+          "sha256": "d083ddd6892e482bc5ad80eca04eef1b58e43266f12abf6662c029045443c0ed"
         },
         {
           "path": "rules/ip/CN_IP_full.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 12142,
-          "sha256": "6303dd4fdeae573d0fe67f5769f427b0a180bec753116a96a5db45e075d668aa"
+          "rules": 12133,
+          "sha256": "1ab368bb89b1678af51b7bd916a4345c9b37205495287f53e31aea7252604943"
         },
         {
           "path": "rules/ip/NO_CN_IP_full.mrs",
@@ -695,8 +695,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt",
           "detected_format": "text",
-          "candidate_rules": 4102,
-          "accepted_rules_before_deduplication": 4102,
+          "candidate_rules": 4106,
+          "accepted_rules_before_deduplication": 4106,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -709,8 +709,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
           "detected_format": "text",
-          "candidate_rules": 1312,
-          "accepted_rules_before_deduplication": 1312,
+          "candidate_rules": 1304,
+          "accepted_rules_before_deduplication": 1304,
           "rejected_rules": 0,
           "rejected": {}
         }
@@ -732,18 +732,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 5414,
+        "source_rules_after_semantic_deduplication": 5410,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 5414,
+        "main_rules": 5410,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 5414,
+          "input_rules": 5410,
           "exact_duplicates_removed": 0,
           "parent_covered_removed": 0,
           "semantic_merges": 0,
-          "output_rules": 5414
+          "output_rules": 5410
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -762,15 +762,15 @@
           "path": "rules/ip/CN_IP_min.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 5414,
-          "sha256": "a33b29e3bc688e4736201553f912573ad1c3e5b9beacf1f1ef9d2d386aeeab39"
+          "rules": 5410,
+          "sha256": "3b7d2b3e18148723184d662781a039b5e5903c115fca3f07c6ca2bd13e4c7b65"
         },
         {
           "path": "rules/ip/CN_IP_min.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 5414,
-          "sha256": "3bced795b4dd8deb9f29f6b1bb9f6938fed4e20272d02a962624b6ce359cfd22"
+          "rules": 5410,
+          "sha256": "d57dae0c436d1ba3003980ff09f79b429bcffcc760075f17cc89ab9b08ae8aad"
         },
         {
           "path": "rules/ip/NO_CN_IP_min.mrs",
