@@ -326,8 +326,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1312,
-          "accepted_rules_before_deduplication": 1312,
+          "candidate_rules": 1304,
+          "accepted_rules_before_deduplication": 1304,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -354,8 +354,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/CRules/refs/heads/mihomo/resources/rules/cn_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 8332,
-          "accepted_rules_before_deduplication": 8332,
+          "candidate_rules": 8335,
+          "accepted_rules_before_deduplication": 8335,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -366,10 +366,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/2673fa4a-5c2c-4d40-9359-13ee392a3be4",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/e15c5031-c8d8-4946-a13e-a2300fc1ee56",
           "detected_format": "mrs",
-          "candidate_rules": 9553,
-          "accepted_rules_before_deduplication": 9553,
+          "candidate_rules": 9558,
+          "accepted_rules_before_deduplication": 9558,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -419,18 +419,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 17861,
+        "source_rules_after_semantic_deduplication": 17899,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 17861,
+        "main_rules": 17899,
         "removed_source_rules": 0,
         "converted_source_rules": 0,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
           "input_rules": 49195,
-          "exact_duplicates_removed": 18806,
-          "parent_covered_removed": 11868,
-          "semantic_merges": 660,
-          "output_rules": 17861
+          "exact_duplicates_removed": 18835,
+          "parent_covered_removed": 11841,
+          "semantic_merges": 620,
+          "output_rules": 17899
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -449,15 +449,15 @@
           "path": "rules/ip/CN_IP.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 17861,
-          "sha256": "de8116925f092c04837cdcbcaa000f4ad68240847a1e3bcd3f0174c2cc9b72db"
+          "rules": 17899,
+          "sha256": "b323af9e60797b9c3baa6bdeb767cda50a078ba6f22569f88c0448b74c30f592"
         },
         {
           "path": "rules/ip/CN_IP.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 17861,
-          "sha256": "f2c9947bbf1302686ea2e543c57e84e4daccd6fddae66226ffaec9794d933e05"
+          "rules": 17899,
+          "sha256": "9724bbecfd3694d8dcc8282eb158f875e7963649e236b472dd3a6b639b0a865d"
         },
         {
           "path": "rules/ip/NO_CN_IP.mrs",
@@ -505,8 +505,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/MihomoRules/refs/heads/main/rules/skk/ip/china_ip_ipv6.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 1312,
-          "accepted_rules_before_deduplication": 1312,
+          "candidate_rules": 1304,
+          "accepted_rules_before_deduplication": 1304,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -533,8 +533,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 9385,
-          "accepted_rules_before_deduplication": 9385,
+          "candidate_rules": 9389,
+          "accepted_rules_before_deduplication": 9389,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -547,8 +547,8 @@
           "status": "ok",
           "final_source": "https://raw.githubusercontent.com/jiuyue52/CRules/refs/heads/mihomo/resources/rules/cn_ip.mrs",
           "detected_format": "mrs",
-          "candidate_rules": 8332,
-          "accepted_rules_before_deduplication": 8332,
+          "candidate_rules": 8335,
+          "accepted_rules_before_deduplication": 8335,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -559,10 +559,10 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/2673fa4a-5c2c-4d40-9359-13ee392a3be4",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/e15c5031-c8d8-4946-a13e-a2300fc1ee56",
           "detected_format": "mrs",
-          "candidate_rules": 9553,
-          "accepted_rules_before_deduplication": 9553,
+          "candidate_rules": 9558,
+          "accepted_rules_before_deduplication": 9558,
           "rejected_rules": 0,
           "rejected": {}
         },
@@ -612,18 +612,18 @@
         }
       ],
       "set_operations": {
-        "source_rules_after_semantic_deduplication": 12132,
+        "source_rules_after_semantic_deduplication": 12150,
         "exclude_rules_after_semantic_deduplication": 11,
-        "main_rules": 12133,
+        "main_rules": 12151,
         "removed_source_rules": 0,
         "converted_source_rules": 1,
         "partial_overlaps_retained": 0,
         "source_deduplication": {
-          "input_rules": 58580,
-          "exact_duplicates_removed": 26562,
-          "parent_covered_removed": 19404,
-          "semantic_merges": 482,
-          "output_rules": 12132
+          "input_rules": 58584,
+          "exact_duplicates_removed": 26595,
+          "parent_covered_removed": 19380,
+          "semantic_merges": 459,
+          "output_rules": 12150
         },
         "exclude_deduplication": {
           "input_rules": 11,
@@ -653,15 +653,15 @@
           "path": "rules/ip/CN_IP_full.mrs",
           "format": "mrs",
           "behavior": "ipcidr",
-          "rules": 12133,
-          "sha256": "d083ddd6892e482bc5ad80eca04eef1b58e43266f12abf6662c029045443c0ed"
+          "rules": 12151,
+          "sha256": "98cfd66267376057e977cf82009fb7c82aa9236290a80e5d2414d18dd820ae21"
         },
         {
           "path": "rules/ip/CN_IP_full.txt",
           "format": "text",
           "behavior": "ipcidr",
-          "rules": 12133,
-          "sha256": "1ab368bb89b1678af51b7bd916a4345c9b37205495287f53e31aea7252604943"
+          "rules": 12151,
+          "sha256": "c133c10ede89e8719abee9cca155784df907b419288e82273289316ac0f4781c"
         },
         {
           "path": "rules/ip/NO_CN_IP_full.mrs",
@@ -802,7 +802,7 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/3f36fbac-2589-4002-a20c-7525df3bdd4a",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/fd5d4950-0b7e-4c8b-a2e9-fbfa56cf3644",
           "detected_format": "mrs",
           "candidate_rules": 915,
           "accepted_rules_before_deduplication": 915,
@@ -1216,7 +1216,7 @@
           "declared_format": "mrs",
           "optional": true,
           "status": "ok",
-          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/2be73be3-7544-48b6-a909-d5012fc491ec",
+          "final_source": "https://release-assets.githubusercontent.com/github-production-release-asset/624368088/35c386d4-0604-4564-bc5b-d8bb07596233",
           "detected_format": "mrs",
           "candidate_rules": 25994,
           "accepted_rules_before_deduplication": 25994,
